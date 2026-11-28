@@ -3,7 +3,7 @@ schema: "library-summary/v1"
 id: owasp-agentic-threats-mitigations-v1-1
 record: owasp-agentic-threats-mitigations-v1-1
 type: summary
-updated: "2026-10-13"
+updated: "2026-11-28"
 ---
 
 # Agentic AI - Threats and Mitigations
@@ -61,4 +61,4 @@ OWASP notes intentionally vulnerable agentic samples in its GitHub repository (n
 - **Threat catalog, not measurement:** threats are described with examples, not evidence of frequency.
 - **Some threats overlap** (e.g. T6/T7, T12/T16); ids are OWASP-specific and need crosswalking.
 - **v1.1 read;** v1.0 (Feb 2025) differs — cite the version.
-- Reference expansion not done in this pass (see PR notes).
+- First-hop bibliography expansion is documented in [the WAVE 1 audit](../../../docs/agentic-mcp-wave1.md); cited stubs are not additional read or reviewed sources.

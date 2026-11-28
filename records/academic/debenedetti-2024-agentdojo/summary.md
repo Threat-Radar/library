@@ -3,7 +3,7 @@ schema: "library-summary/v1"
 id: debenedetti-2024-agentdojo
 record: debenedetti-2024-agentdojo
 type: summary
-updated: "2026-10-13"
+updated: "2026-11-28"
 ---
 
 # AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
@@ -61,4 +61,4 @@ The benchmark is open source (https://agentdojo.spylab.ai; code on GitHub, licen
 - **2024 models.** Success rates are for the models tested then; newer models and defenses change the numbers.
 - **Simulated environments.** Tools are mock-ups of email, banking and travel, not live services.
 - **Defenses evaluated are early ones** (detectors, delimiting, tool filtering); later architectural defenses are not covered.
-- Reference expansion not done in this pass (see PR notes).
+- First-hop bibliography expansion is documented in [the WAVE 1 audit](../../../docs/agentic-mcp-wave1.md); cited stubs are not additional read or reviewed sources.

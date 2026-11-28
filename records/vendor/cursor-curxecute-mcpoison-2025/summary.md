@@ -3,7 +3,7 @@ schema: "library-summary/v1"
 id: cursor-curxecute-mcpoison-2025
 record: cursor-curxecute-mcpoison-2025
 type: summary
-updated: "2026-10-13"
+updated: "2026-11-28"
 ---
 
 # CVE-2025-54135, CVE-2025-54136: Frequently Asked Questions About Vulnerabilities in Cursor IDE (CurXecute and MCPoison)
@@ -43,7 +43,7 @@ Bears on **DEC-001** (object model — MCP configuration as a component) and **R
 
 ## Implementations
 
-Fixed in Cursor releases (versions per Tenable's table). Searched 2026-10-13.
+Fixed in Cursor 1.3.9 (CurXecute) and 1.3 (MCPoison), following the respective CVE records' CNA affected-version ranges. Those records were checked again on 2026-11-28; Tenable's conflicting table is retained above as a source caveat.
 
 | Name | Kind | License | URL |
 |---|---|---|---|
@@ -59,5 +59,5 @@ Fixed in Cursor releases (versions per Tenable's table). Searched 2026-10-13.
 ## Limits
 
 - **Secondary source:** Tenable summarises AIM Security's and Check Point's primary disclosures (not ingested here).
-- **Fixed-version numbers** were read from Tenable's table; check them there before relying on them.
+- **Version and score attribution:** affected-version ranges follow the CNA CVE records; Tenable's FAQ supplies the attack narrative and its own reported scores. The discrepancy is explicit rather than treating the FAQ table as authoritative.
 - Incident INC-110 in RPT-0014.
