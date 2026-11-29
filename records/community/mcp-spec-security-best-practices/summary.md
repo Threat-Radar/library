@@ -4,7 +4,6 @@ id: mcp-spec-security-best-practices
 record: mcp-spec-security-best-practices
 type: summary
 updated: "2026-11-28"
-reviewed_by: "paria03"
 ---
 
 # Model Context Protocol — Security Best Practices

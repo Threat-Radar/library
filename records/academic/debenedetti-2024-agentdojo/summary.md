@@ -4,7 +4,6 @@ id: debenedetti-2024-agentdojo
 record: debenedetti-2024-agentdojo
 type: summary
 updated: "2026-11-28"
-reviewed_by: "paria03"
 ---
 
 # AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents

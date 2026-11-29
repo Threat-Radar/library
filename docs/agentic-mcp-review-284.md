@@ -4,7 +4,7 @@ id: agentic-mcp-review-284
 title: "Agentic/MCP five-source review and sign-off (#284)"
 type: assessment
 status: draft
-version: "0.1.1"
+version: "0.1.2"
 updated: "2026-11-28"
 needs_review: true
 reviewed: false
@@ -32,12 +32,20 @@ neither creates a signature on their behalf nor transfers authorship of the
 check. The new sample below is supporting evidence for @paria03's own acceptance;
 it is not a new independent review by another teammate.
 
-**Human acceptance:** on 2026-11-28, @paria03 explicitly accepted the
-five-source checklist and authorized the five signatures: "Accept the five
-summaries and sign as paria03". Each sampled summary now records
-`reviewed_by: "paria03"`. This is the owner's acceptance of the bounded sample,
-with the original independent check still attributed separately above. The
-HTML-capture limitations below are part of that accepted scope.
+**Owner acceptance and R-018:** on 2026-11-28, @paria03 accepted the bounded
+five-source checklist and asked to sign as its owner. Library#56 initially
+placed that acceptance in `reviewed_by`, but
+[the review](https://github.com/Threat-Radar/library/pull/56#pullrequestreview-6101082420)
+correctly identified that the author cannot supply their own review-partner
+signature. The five self-signatures are removed. The owner's acceptance remains
+recorded only here, with the HTML-capture limitations below.
+
+R-018 in tmodel's
+[LANES.md](https://github.com/Threat-Radar/tmodel/blob/main/research/0014-ai-threat-model/LANES.md)
+requires the review partner to sign. @kriishnaa-18's existing independent checks
+remain credited above; a new signature must come from that reviewer. An owner
+acceptance would need an explicit sponsor-approved policy change before it could
+satisfy this field. No such exception is claimed or proposed by this PR.
 
 ## Capture identity and limits
 
@@ -81,7 +89,8 @@ that bibliography expansion is still undone; retain all benchmark limitations.
 ## OWASP Agentic AI: Threats and Mitigations v1.1
 
 Record: `owasp-agentic-threats-mitigations-v1-1`.
-[Direct primary PDF](https://genai.owasp.org/download/45674/).
+[Official resource page](https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/)
+and [PDF download endpoint](https://genai.owasp.org/download/45674/).
 
 - PDF cover: version 1.1, December 2025; the file has 53 physical pages.
 - Agentic AI Threat Model / taxonomy sections: T1 through T17, including
@@ -89,10 +98,16 @@ Record: `owasp-agentic-threats-mitigations-v1-1`.
 - Mitigation Strategies / Example Threat Models: six playbooks; enterprise
   copilots and smart-home camera agents are among the example settings.
 
-Result: sampled claims supported. The direct download's bytes match the digest,
-confirming the earlier URL correction. Keep the catalog/measurement distinction,
-version boundary and interpretation limits. Reference-expansion status now points
-to the merged WAVE 1 audit rather than saying it remains undone.
+Result: sampled claims supported. The PDF obtained during this check matches
+the recorded digest. The download endpoint is not a reliable anonymous script
+URL: a later reviewer received an HTML "No Access" page and obtained the PDF
+through the official resource page's download button. Access may depend on that
+page/session flow. A plain fetch during this follow-up also returned the matching
+PDF, so the behavior is access-context dependent. The resource page currently
+links the endpoint with a `tmstv` query parameter. Follow that page's download
+flow and verify PDF bytes and the recorded SHA-256; never treat HTML as a
+replacement capture. Keep the version and
+catalog/measurement limits. The summary records this access caveat.
 
 ## MCP Security Best Practices
 
@@ -156,10 +171,11 @@ on the PR's exact head.
 Local checks pass: 15 YAML-reader tests, 1,045 records and bibliography entries
 (zero errors; the same 99 warnings), 53 requirements files, 181 artifact files
 (zero errors; 38 existing warnings), export/reindex and the extraction gate.
-Sign-off metadata validates separately after the human acceptance. All five
-original capture pins and source metadata remain unchanged.
+The removed self-signatures do not count as partner review. All five original
+capture pins and bibliographic record metadata remain unchanged.
 
-This completes the implementation of reassigned #284 in this PR. The change
-still requires normal PR review and merge. It does not close #78 or pass the
-sponsor's #84 WAVE 2 gate. Human acceptance, original independent-review credit
-and the five-source scope remain distinct.
+Source corrections and the review packet are implemented, but #284 remains
+incomplete until its R-018 partner signature is supplied and the PR is reviewed
+and merged. This does not close #78 or pass its #84 WAVE 2 gate. Owner
+acceptance, historical independent-check credit and partner sign-off remain
+distinct.
