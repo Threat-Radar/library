@@ -3,7 +3,8 @@ schema: "library-summary/v1"
 id: pillar-2025-rules-file-backdoor
 record: pillar-2025-rules-file-backdoor
 type: summary
-updated: "2026-10-13"
+updated: "2026-11-28"
+reviewed_by: "paria03"
 ---
 
 # New Vulnerability in GitHub Copilot and Cursor: How Hackers Can Weaponize Code Agents

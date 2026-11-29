@@ -4,7 +4,7 @@ id: agentic-mcp-review-284
 title: "Agentic/MCP five-source review and sign-off (#284)"
 type: assessment
 status: draft
-version: "0.1.0"
+version: "0.1.1"
 updated: "2026-11-28"
 needs_review: true
 reviewed: false
@@ -32,8 +32,12 @@ neither creates a signature on their behalf nor transfers authorship of the
 check. The new sample below is supporting evidence for @paria03's own acceptance;
 it is not a new independent review by another teammate.
 
-**Human acceptance:** pending explicit acceptance of this five-source checklist.
-No `reviewed_by` signature is added by the source checks alone.
+**Human acceptance:** on 2026-11-28, @paria03 explicitly accepted the
+five-source checklist and authorized the five signatures: "Accept the five
+summaries and sign as paria03". Each sampled summary now records
+`reviewed_by: "paria03"`. This is the owner's acceptance of the bounded sample,
+with the original independent check still attributed separately above. The
+HTML-capture limitations below are part of that accepted scope.
 
 ## Capture identity and limits
 
@@ -149,5 +153,13 @@ artifacts, export/reindex, bibliography count, extraction gate, no dangling
 relations, no third-party documents, whitespace and DCO. Hosted checks must pass
 on the PR's exact head.
 
-This PR does not close #78 or pass the sponsor's #84 WAVE 2 gate. Its human
-acceptance, reviewer attribution and five-source scope must remain explicit.
+Local checks pass: 15 YAML-reader tests, 1,045 records and bibliography entries
+(zero errors; the same 99 warnings), 53 requirements files, 181 artifact files
+(zero errors; 38 existing warnings), export/reindex and the extraction gate.
+Sign-off metadata validates separately after the human acceptance. All five
+original capture pins and source metadata remain unchanged.
+
+This completes the implementation of reassigned #284 in this PR. The change
+still requires normal PR review and merge. It does not close #78 or pass the
+sponsor's #84 WAVE 2 gate. Human acceptance, original independent-review credit
+and the five-source scope remain distinct.

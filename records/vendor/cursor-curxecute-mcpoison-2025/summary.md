@@ -4,6 +4,7 @@ id: cursor-curxecute-mcpoison-2025
 record: cursor-curxecute-mcpoison-2025
 type: summary
 updated: "2026-11-28"
+reviewed_by: "paria03"
 ---
 
 # CVE-2025-54135, CVE-2025-54136: Frequently Asked Questions About Vulnerabilities in Cursor IDE (CurXecute and MCPoison)

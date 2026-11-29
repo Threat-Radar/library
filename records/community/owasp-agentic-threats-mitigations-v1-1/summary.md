@@ -4,6 +4,7 @@ id: owasp-agentic-threats-mitigations-v1-1
 record: owasp-agentic-threats-mitigations-v1-1
 type: summary
 updated: "2026-11-28"
+reviewed_by: "paria03"
 ---
 
 # Agentic AI - Threats and Mitigations
