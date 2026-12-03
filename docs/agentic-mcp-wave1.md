@@ -4,8 +4,8 @@ id: agentic-mcp-wave1
 title: "Agentic/MCP WAVE 1 bibliography completion (#78)"
 type: assessment
 status: draft
-version: "0.1.2"
-updated: "2026-11-28"
+version: "0.1.4"
+updated: "2026-12-02"
 needs_review: true
 reviewed: false
 ---
@@ -25,8 +25,9 @@ proposals awaiting review. No human review or `reviewed_by` signature is added h
   previously existing `cisa-ai-in-ot-principles` record. Every source now has the
   six summary sections, three applicability axes and four RPT-0014 topic rows.
 - The 14 AI subject tags actually used by this lane are promoted into
-  `schema/tags.yaml`. Shelf labels are removed from the 19 lane-authored tag
-  lists; the two OWASP records gain the semantic role `prior-art`. The reused
+  `schema/tags.yaml`. Shelf labels are removed from 17 source records;
+  `owasp-agentic-threats-mitigations-v1-1` and `owasp-mcp-top10-2025` gain
+  the semantic role `prior-art`. The reused
   CISA record keeps its existing topic, tags and extracted material.
 - The first-hop reference pass records 147 distinct cited works in 190 source
   citation edges: 12 held records, 58 works already in the source corpus and
@@ -184,7 +185,8 @@ Local CI steps passed: 15 YAML reader tests, 53 requirements files,
 1,045 bibliography entries, the extraction gate and the third-party-document
 check. All 20 source assignments, summary sections, applicability ratings,
 controlled tags, 190 forward citations, 77 owned stubs and 97 topic members
-reconcile. Source metadata, digests and reviews remain unchanged. The companion
+reconcile. Source content URLs, digests and prior reviews remain unchanged;
+the label/role changes above are intentional tag-metadata changes. The companion
 tmodel#271 passes its architecture check (29 documents, zero errors). Generated
 views remain untracked.
 
@@ -205,7 +207,7 @@ tmodel#271 follows the library merge.
 | 20 assigned bibliography records | Original summaries merged in library#22; tag/applicability/reference cleanup in library#53 |
 | Controlled tags, applicability, citation stubs and lane note | Implemented; library#53 and companion tmodel#271; merge after current-head checks/review |
 | Pending-reference resolution | Implemented: three links, zero pending records |
-| Five-source human signatures | @kriishnaa-18, [tmodel#284](https://github.com/Threat-Radar/tmodel/issues/284); the earlier fixes are present, but no `reviewed_by` signature exists yet |
+| Five-source partner signatures | @paria03 coordinates [tmodel#284](https://github.com/Threat-Radar/tmodel/issues/284). @kriishnaa-18’s R-018 signature is recorded in the five summaries in [library#56](https://github.com/Threat-Radar/library/pull/56). #284 remains open pending fresh checks, review and merge. See the [five-source review audit](agentic-mcp-review-284.md). |
 | Review-partner duty for catalogs/schema | @paria03 completed [tmodel#285](https://github.com/Threat-Radar/tmodel/issues/285) |
 | Comparable calibration / extraction gate | @nymble, tmodel#84; still open |
 | WAVE 2 extraction and news sweep | Deferred until the #84 gate; not claimed complete |

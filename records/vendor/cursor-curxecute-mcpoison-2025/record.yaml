@@ -38,7 +38,7 @@ applicability:
   this_project: core
 usefulness:
   verdict: useful
-  reason: "Two CVEs in Cursor's MCP handling: prompt injection rewriting mcp.json (CurXecute, CVSS 8.5) and approved MCP configs changed silently later (MCPoison, CVSS 7.2) — real, scored MCP vulnerabilities."
+  reason: "Two CVEs in Cursor's MCP handling: prompt injection rewriting mcp.json (CurXecute, CVSS 8.6 in the CNA record / 8.5 in Tenable) and approved MCP configs changed silently later (MCPoison, CVSS 7.2) — real, scored MCP vulnerabilities."
   assessed: "2026-10-13"
 topic: ai-threat-model-agentic-mcp
 tags:

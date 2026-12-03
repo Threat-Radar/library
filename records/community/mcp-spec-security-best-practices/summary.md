@@ -3,7 +3,8 @@ schema: "library-summary/v1"
 id: mcp-spec-security-best-practices
 record: mcp-spec-security-best-practices
 type: summary
-updated: "2026-10-13"
+updated: "2026-12-02"
+reviewed_by: "kriishnaa-18"
 ---
 
 # Model Context Protocol — Security Best Practices

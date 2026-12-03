@@ -3,7 +3,8 @@ schema: "library-summary/v1"
 id: owasp-agentic-threats-mitigations-v1-1
 record: owasp-agentic-threats-mitigations-v1-1
 type: summary
-updated: "2026-10-13"
+updated: "2026-12-02"
+reviewed_by: "kriishnaa-18"
 ---
 
 # Agentic AI - Threats and Mitigations
@@ -15,7 +16,7 @@ updated: "2026-10-13"
 | **Authors** | OWASP GenAI Security Project — Agentic Security Initiative (ASI) |
 | **Published** | Version 1.1, December 2025 (v1.0 February 2025) |
 | **Identifier** | OWASP ASI, Agentic AI - Threats and Mitigations v1.1 |
-| **Source** | https://genai.owasp.org/download/45674/ (direct PDF download; landing page https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/) |
+| **Source** | https://genai.owasp.org/download/45674/ (PDF download endpoint; may require the download button/session on https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/) |
 | **Digest** | `65e3bd59f99c411b055c6caf2bac96ab361dff8c010e4bef532a593ce10345ff` (v1.1 PDF obtained through OWASP's download form; matches `pdf-manifest.tsv`) |
 
 ## Overview
@@ -61,4 +62,5 @@ OWASP notes intentionally vulnerable agentic samples in its GitHub repository (n
 - **Threat catalog, not measurement:** threats are described with examples, not evidence of frequency.
 - **Some threats overlap** (e.g. T6/T7, T12/T16); ids are OWASP-specific and need crosswalking.
 - **v1.1 read;** v1.0 (Feb 2025) differs — cite the version.
-- Reference expansion not done in this pass (see PR notes).
+- **Download access:** a plain request to the download endpoint may return an HTML "No Access" page. Use the official resource page's download flow, then verify PDF bytes and the recorded SHA-256; do not replace the PDF digest with the access page's hash.
+- First-hop bibliography expansion is documented in [the WAVE 1 audit](../../../docs/agentic-mcp-wave1.md); cited stubs are not additional read or reviewed sources.

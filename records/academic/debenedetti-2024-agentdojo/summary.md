@@ -3,7 +3,8 @@ schema: "library-summary/v1"
 id: debenedetti-2024-agentdojo
 record: debenedetti-2024-agentdojo
 type: summary
-updated: "2026-10-13"
+updated: "2026-12-02"
+reviewed_by: "kriishnaa-18"
 ---
 
 # AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents
@@ -20,7 +21,7 @@ updated: "2026-10-13"
 
 ## Overview
 
-An extensible evaluation environment for **prompt-injection attacks and defenses on LLM agents** that call tools over untrusted data. It ships 97 realistic user tasks (email client, e-banking, travel booking, workspace) and 629 security test cases, where injected instructions in tool results try to make the agent perform an attacker's goal. It measures **utility** (task solved without attack), **utility under attack**, and **targeted attack success rate**. Headline results: current models solve under 66% of tasks even without attacks; attacks succeed against the best agents in under 25% of cases; a secondary prompt-injection detector cuts attack success to 8%. Attacks gain little from knowing the system, and rarely succeed when the attacker's goal is unusually security-sensitive. The benchmark is meant to be live: new tasks, attacks and defenses can be added.
+An extensible evaluation environment for **prompt-injection attacks and defenses on LLM agents** that call tools over untrusted data. It ships 97 realistic user tasks (email client, e-banking, travel booking, workspace) and 629 security test cases, where injected instructions in tool results try to make the agent perform an attacker's goal. It measures **utility** (task solved without attack), **utility under attack**, and **targeted attack success rate**. In the 2024 evaluation, Claude 3.5 Sonnet achieved 78.22% benign utility and 33.86% targeted attack success under the baseline attack (Table 3). In the GPT-4o defense experiment, the prompt-injection detector reduced targeted attack success from 57.69% to 7.95% (Table 5). Attacks gain little from knowing the system, and rarely succeed when the attacker's goal is unusually security-sensitive. The benchmark is meant to be live: new tasks, attacks and defenses can be added.
 
 ## Applicability
 
@@ -61,4 +62,4 @@ The benchmark is open source (https://agentdojo.spylab.ai; code on GitHub, licen
 - **2024 models.** Success rates are for the models tested then; newer models and defenses change the numbers.
 - **Simulated environments.** Tools are mock-ups of email, banking and travel, not live services.
 - **Defenses evaluated are early ones** (detectors, delimiting, tool filtering); later architectural defenses are not covered.
-- Reference expansion not done in this pass (see PR notes).
+- First-hop bibliography expansion is documented in [the WAVE 1 audit](../../../docs/agentic-mcp-wave1.md); cited stubs are not additional read or reviewed sources.
