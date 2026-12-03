@@ -4,8 +4,8 @@ id: agentic-mcp-wave1
 title: "Agentic/MCP WAVE 1 bibliography completion (#78)"
 type: assessment
 status: draft
-version: "0.1.3"
-updated: "2026-11-28"
+version: "0.1.4"
+updated: "2026-12-02"
 needs_review: true
 reviewed: false
 ---
@@ -207,7 +207,7 @@ tmodel#271 follows the library merge.
 | 20 assigned bibliography records | Original summaries merged in library#22; tag/applicability/reference cleanup in library#53 |
 | Controlled tags, applicability, citation stubs and lane note | Implemented; library#53 and companion tmodel#271; merge after current-head checks/review |
 | Pending-reference resolution | Implemented: three links, zero pending records |
-| Five-source partner signatures | [tmodel#284](https://github.com/Threat-Radar/tmodel/issues/284) is coordinated by @paria03; @kriishnaa-18 performed the original independent check. Library#56 contains the review packet and corrections; author self-signatures were removed, and the R-018 partner signature remains pending |
+| Five-source partner signatures | @paria03 coordinates [tmodel#284](https://github.com/Threat-Radar/tmodel/issues/284). @kriishnaa-18’s R-018 signature is recorded in the five summaries in [library#56](https://github.com/Threat-Radar/library/pull/56). #284 remains open pending fresh checks, review and merge. See the [five-source review audit](agentic-mcp-review-284.md). |
 | Review-partner duty for catalogs/schema | @paria03 completed [tmodel#285](https://github.com/Threat-Radar/tmodel/issues/285) |
 | Comparable calibration / extraction gate | @nymble, tmodel#84; still open |
 | WAVE 2 extraction and news sweep | Deferred until the #84 gate; not claimed complete |

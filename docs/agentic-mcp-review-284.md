@@ -4,8 +4,8 @@ id: agentic-mcp-review-284
 title: "Agentic/MCP five-source review and sign-off (#284)"
 type: assessment
 status: draft
-version: "0.1.2"
-updated: "2026-11-28"
+version: "0.1.3"
+updated: "2026-12-02"
 needs_review: true
 reviewed: false
 ---
@@ -47,6 +47,27 @@ remain credited above; a new signature must come from that reviewer. An owner
 acceptance would need an explicit sponsor-approved policy change before it could
 satisfy this field. No such exception is claimed or proposed by this PR.
 
+## Independent partner sign-off
+
+On 2026-12-02, @kriishnaa-18 confirmed the AgentDojo correction and explicitly
+authorized their R-018 signature for these five summaries after verification
+against Tables 3 and 5. Their original review is recorded in
+[library#22](https://github.com/Threat-Radar/library/pull/22#issuecomment-6355715327).
+The confirmation covered the source packet at
+[`5fa22a9`](https://github.com/Threat-Radar/library/commit/5fa22a9ca7be937cc3339797fb37073586f73eca)
+with the AgentDojo correction below. Each of the following summaries in
+[library#56](https://github.com/Threat-Radar/library/pull/56) records
+`reviewed_by: "kriishnaa-18"`:
+
+- `debenedetti-2024-agentdojo`
+- `mcp-spec-security-best-practices`
+- `owasp-agentic-threats-mitigations-v1-1`
+- `cursor-curxecute-mcpoison-2025`
+- `pillar-2025-rules-file-backdoor`
+
+The sign-off covers these summaries and their documented capture limitations.
+The WAVE 1 bibliography and its cited stubs are outside its scope.
+
 ## Capture identity and limits
 
 The two PDFs were fetched again on 2026-11-28 and match their recorded SHA-256:
@@ -79,12 +100,15 @@ Record: `debenedetti-2024-agentdojo`.
 - PDF page 1, abstract: 97 tasks and 629 security test cases.
 - PDF page 2 / Figure 1: attacker-controlled tool data, user goals and separate
   utility/security evaluation; the environment is extensible.
-- PDF page 2, introduction: the reported below-66% utility, below-25% attack
-  success and 8% detector result support the summary's historical figures.
+- Table 3 reports 78.22% benign utility and 33.86% targeted attack success
+  under the baseline attack for Claude 3.5 Sonnet. These figures exceed the
+  introduction's headline figures of below 66% and below 25%, respectively.
+- Table 5 reports 57.69% targeted attack success for GPT-4o without a defense
+  and 7.95% with the prompt-injection detector.
 
-Result: sampled claims supported. These are 2024 benchmark results, not current
-product risk ratings or measured incident prevalence. Remove the stale statement
-that bibliography expansion is still undone; retain all benchmark limitations.
+Result: the summary cites the detailed v3 results for the 2024 benchmark and
+retains the benchmark limitations. Its bibliography note points to the WAVE 1
+audit.
 
 ## OWASP Agentic AI: Threats and Mitigations v1.1
 
@@ -168,14 +192,12 @@ artifacts, export/reindex, bibliography count, extraction gate, no dangling
 relations, no third-party documents, whitespace and DCO. Hosted checks must pass
 on the PR's exact head.
 
-Local checks pass: 15 YAML-reader tests, 1,045 records and bibliography entries
-(zero errors; the same 99 warnings), 53 requirements files, 181 artifact files
-(zero errors; 38 existing warnings), export/reindex and the extraction gate.
-The removed self-signatures do not count as partner review. All five original
-capture pins and bibliographic record metadata remain unchanged.
+At `5fa22a9`, local checks passed for 15 YAML-reader tests, 1,045 records and
+bibliography entries (zero errors and 99 existing warnings), 53 requirements
+files, 181 artifact files (zero errors and 38 existing warnings), export/reindex
+and the extraction gate. The five original capture pins and bibliographic record
+metadata are preserved.
 
-Source corrections and the review packet are implemented, but #284 remains
-incomplete until its R-018 partner signature is supplied and the PR is reviewed
-and merged. This does not close #78 or pass its #84 WAVE 2 gate. Owner
-acceptance, historical independent-check credit and partner sign-off remain
-distinct.
+The five summaries record the independent partner's signature. #284 remains open
+pending fresh checks, review and merge of library#56. #78 and its #84 WAVE 2
+gate remain open.
